@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\konrad\\source\\repos\\JaProj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2BB94E72-3E64-4993-B70C-A8CAEA47EBC9}|JaProj\\JaProj.csproj|C:\\Users\\konrad\\source\\repos\\JaProj\\japroj\\imagesharpening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BB94E72-3E64-4993-B70C-A8CAEA47EBC9}|JaProj\\JaProj.csproj|solutionrelative:japroj\\imagesharpening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BB94E72-3E64-4993-B70C-A8CAEA47EBC9}|JaProj\\JaProj.csproj|C:\\Users\\konrad\\source\\repos\\JaProj\\japroj\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BB94E72-3E64-4993-B70C-A8CAEA47EBC9}|JaProj\\JaProj.csproj|solutionrelative:japroj\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D258674-EC81-4C89-9FE3-FAED8D6CE87A}|JAAsm\\JAAsm.vcxproj|C:\\Users\\konrad\\source\\repos\\JaProj\\JAAsm\\JAAsm.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9D258674-EC81-4C89-9FE3-FAED8D6CE87A}|JAAsm\\JAAsm.vcxproj|solutionrelative:JAAsm\\JAAsm.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BB94E72-3E64-4993-B70C-A8CAEA47EBC9}|JaProj\\JaProj.csproj|C:\\Users\\konrad\\source\\repos\\JaProj\\japroj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BB94E72-3E64-4993-B70C-A8CAEA47EBC9}|JaProj\\JaProj.csproj|solutionrelative:japroj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\konrad\\source\\repos\\JaProj\\JaProj\\Program.cs",
+              "RelativeDocumentMoniker": "JaProj\\Program.cs",
+              "ToolTip": "C:\\Users\\konrad\\source\\repos\\JaProj\\JaProj\\Program.cs",
+              "RelativeToolTip": "JaProj\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:17:18.345Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImageSharpening.cs",
+              "DocumentMoniker": "C:\\Users\\konrad\\source\\repos\\JaProj\\JaProj\\ImageSharpening.cs",
+              "RelativeDocumentMoniker": "JaProj\\ImageSharpening.cs",
+              "ToolTip": "C:\\Users\\konrad\\source\\repos\\JaProj\\JaProj\\ImageSharpening.cs",
+              "RelativeToolTip": "JaProj\\ImageSharpening.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:43:18.831Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\konrad\\source\\repos\\JaProj\\JaProj\\Form1.cs",
+              "RelativeDocumentMoniker": "JaProj\\Form1.cs",
+              "ToolTip": "C:\\Users\\konrad\\source\\repos\\JaProj\\JaProj\\Form1.cs",
+              "RelativeToolTip": "JaProj\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T13:03:01.135Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JAAsm.asm",
+              "DocumentMoniker": "C:\\Users\\konrad\\source\\repos\\JaProj\\JAAsm\\JAAsm.asm",
+              "RelativeDocumentMoniker": "JAAsm\\JAAsm.asm",
+              "ToolTip": "C:\\Users\\konrad\\source\\repos\\JaProj\\JAAsm\\JAAsm.asm",
+              "RelativeToolTip": "JAAsm\\JAAsm.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-16T14:02:23.854Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

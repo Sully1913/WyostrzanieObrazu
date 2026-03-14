@@ -1,0 +1,10 @@
+C:\Users\konrad\source\repos\JaProj\JaProj\obj\x64\Release\JaProj.csproj.AssemblyReference.cache
+C:\Users\konrad\source\repos\JaProj\JaProj\obj\x64\Release\JaProj.Form1.resources
+C:\Users\konrad\source\repos\JaProj\JaProj\obj\x64\Release\JaProj.Properties.Resources.resources
+C:\Users\konrad\source\repos\JaProj\JaProj\obj\x64\Release\JaProj.csproj.GenerateResource.cache
+C:\Users\konrad\source\repos\JaProj\JaProj\obj\x64\Release\JaProj.csproj.CoreCompileInputs.cache
+C:\Users\konrad\source\repos\JaProj\JaProj\bin\x64\Release\JaProj.exe.config
+C:\Users\konrad\source\repos\JaProj\JaProj\bin\x64\Release\JaProj.exe
+C:\Users\konrad\source\repos\JaProj\JaProj\bin\x64\Release\JaProj.pdb
+C:\Users\konrad\source\repos\JaProj\JaProj\obj\x64\Release\JaProj.exe
+C:\Users\konrad\source\repos\JaProj\JaProj\obj\x64\Release\JaProj.pdb
